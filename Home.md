@@ -47,6 +47,6 @@ Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Me
 Kada radnik upali sučelje ono mora tražiti informacije od repozitorija jela kako bi moglo korisniku prikazati sve opcije. Nakon što su opcije prikazane, radnik bira jela i/ili menije za koje želi napraviti izvještaj i unosi ostale potrebne podatke vezane za izvještaj kao što su vrijeme gledanja. Sustav stvori i pohrani novonastali izvještaj u repozitorij izvještaja.
 ![]()
 
-### 2.3.4. Dijagram aktivnosti Izrada općenite narudžbe
+### 2.3.4. Dijagram aktivnosti Izrada izvještaja menija
 Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Menzoramu, i Radnika. Slijed aktivnosti može završiti na nekoliko načina, ovisno o tome prođe li narudžba sve potrebne kriterije. Na tri zasebna mjesta se provjerava ako je narudžba prihvaćena. Sustav povlači informacije o dostupnim jelima i pita oba actora ako prihvaćaju danu narudžbu prije nego što je stvori.
 ### 2.3.5. Dijagram klasa Izrada izvještaja menija
