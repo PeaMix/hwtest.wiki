@@ -44,8 +44,7 @@ Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Me
 
 ### 2.3.3. Dijagram slijeda Izrada izvještaja menija
 
-U ovom procesu se događa izmjena podataka između radnika i studenta. Sučelje za novu narudžbu traži podatke od studenta, verificira ih s bazom podataka koja drži trenutno stanje svih jela, te nakon toga proslijedi zahtjev za narudžbu sučelju za radnike nakon što je student potvrdio da želi finalizirati svoju narudžbu. Radnik potvrđuje narudžbu, i onda se narudžba stvara. U alternativnom se slučaju ne izvrše zadnjih par koraka ovog procesa, ali sve ostalo je identično te nije potrebno crtati novi slijed događaja samo za te instance.
-### 2.3.4. Dijagram aktivnosti Izrada izvještaja menija
+Kada radnik upali sučelje ono mora tražiti informacije od repozitorija jela kako bi moglo korisniku prikazati sve opcije. Nakon što su opcije prikazane, radnik bira jela i/ili menije za koje želi napraviti izvještaj i unosi ostale potrebne podatke vezane za izvještaj kao što su vrijeme gledanja. Sustav stvori i pohrani novonastali izvještaj u repozitorij izvještaja.
 ![]()
 Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Menzoramu, i Radnika. Slijed aktivnosti može završiti na nekoliko načina, ovisno o tome prođe li narudžba sve potrebne kriterije. Na tri zasebna mjesta se provjerava ako je narudžba prihvaćena. Sustav povlači informacije o dostupnim jelima i pita oba actora ako prihvaćaju danu narudžbu prije nego što je stvori.
 ### 2.3.5. Dijagram klasa Izrada izvještaja menija
