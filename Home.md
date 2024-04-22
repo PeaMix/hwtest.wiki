@@ -54,3 +54,7 @@ Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Me
 
 ## 2.4. Kompletan dijagram klasa
 ## 2.5. Kompletan model podataka (ERA dijagram)
+Postoji osam entiteta na ERA dijagramu: Student, Recenzija, Recenzija_Student,
+Jelo, Menu, Jelo_Menu, Izvještaj, i Radnik. Svi su objekti spojeni samo vezama jedan
+prema više. Entiteti Recenzija_Student i Jelo_Menu su jedini entiteti koji sadrže
+samo strane ključeve.
