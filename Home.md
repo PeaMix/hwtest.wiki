@@ -26,8 +26,8 @@ Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Me
 ### 2.2.5. Dijagram klasa Izrada općenite narudžbe
 
 
-## 2.3. Specifikacija slučaja korištenja Izrada općenite narudžbe
-### 2.3.1. Detaljna specifikacija Izrada općenite narudžbe
+## 2.3. Specifikacija slučaja korištenja Izrada izvještaja menija
+### 2.3.1. Detaljna specifikacija Izrada izvještaja menija
 | **Naziv**                          | **Opis**                                                                                                                                                                                         |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Sudionici:**                     | Radnik                                                                                                                                                                                   |
@@ -40,12 +40,12 @@ Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Me
 | **Alternativni procesi**           | **A** (1) Radnik nije autoriziran za pristup izradi izvještaja menija <br> (2-5) Sustav ne dopušta pristup izradi izvještaja menija <br> **B** (1-2) Kao standardni proces <br> (3') Radnik unosi nevaljane podatke u izvještaj <br> (4-5) Kao u standardnom procesu |
 
 
-### 2.3.2. Skice ekrana uključenih u Izrada općenite narudžbe
+### 2.3.2. Skice ekrana uključenih u Izrada izvještaja menija
 
-### 2.3.3. Dijagram slijeda Izrada općenite narudžbe
-![](https://github.com/foivz/pi2024-zadace-MarkoIvic42/blob/master/Documentation/Izrada%20op%C4%87enite%20narud%C5%BEbe%20dijagram%20slijeda.jpg)
+### 2.3.3. Dijagram slijeda Izrada izvještaja menija
+
 U ovom procesu se događa izmjena podataka između radnika i studenta. Sučelje za novu narudžbu traži podatke od studenta, verificira ih s bazom podataka koja drži trenutno stanje svih jela, te nakon toga proslijedi zahtjev za narudžbu sučelju za radnike nakon što je student potvrdio da želi finalizirati svoju narudžbu. Radnik potvrđuje narudžbu, i onda se narudžba stvara. U alternativnom se slučaju ne izvrše zadnjih par koraka ovog procesa, ali sve ostalo je identično te nije potrebno crtati novi slijed događaja samo za te instance.
-### 2.3.4. Dijagram aktivnosti Izrada općenite narudžbe
-![](https://github.com/foivz/pi2024-zadace-MarkoIvic42/blob/master/Documentation/Dijagram%20aktivnosti%20Izrada%20op%C4%87enite%20narud%C5%BEbe.jpg)
+### 2.3.4. Dijagram aktivnosti Izrada izvještaja menija
+![]()
 Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Menzoramu, i Radnika. Slijed aktivnosti može završiti na nekoliko načina, ovisno o tome prođe li narudžba sve potrebne kriterije. Na tri zasebna mjesta se provjerava ako je narudžba prihvaćena. Sustav povlači informacije o dostupnim jelima i pita oba actora ako prihvaćaju danu narudžbu prije nego što je stvori.
-### 2.3.5. Dijagram klasa Izrada općenite narudžbe
+### 2.3.5. Dijagram klasa Izrada izvještaja menija
