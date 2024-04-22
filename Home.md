@@ -28,16 +28,16 @@ Dijagram aktivnosti ima horizontalni swimlane koji je podijeljen na Studenta, Me
 
 ## 2.3. Specifikacija slučaja korištenja Izrada izvještaja menija
 ### 2.3.1. Detaljna specifikacija Izrada izvještaja menija
-| **Naziv**                          | **Opis**                                                                                                                                                                                         |
-|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Sudionici:**                     | Radnik                                                                                                                                                                                   |
-| **Okidači:**                       | Radnik pristupa stvaranju izvještaja menija                                                                                                                                                             |
-| **Preduvjet:**                     | Radnik je prijavljen u sustav                                                                                                                                                                  |
-| **Stanje sustava nakon uspješnog izvršenja:** | Stvoren je novi izvještaj menija.                                                                                                                                                                    |
-| **Iznimke:**                       | 1. Radnik ne može pristupiti izradi izvještaja menija. <br> 2. Radnik unosi nevaljane podatke u izvještaj.                                                                                                                                                                                |
-| **Stanje sustava nakon pojave iznimke:**    | 1. Radnik nije uspio pristupiti izradi izvještaja menija. <br> 2. Nevaljani podaci nisu pohranjeni u sustavu.                                                                                                                   |
-| **Standardni proces:**             | (1) Radnik pristupa stvaranju izvještaja menija <br> (2) Sustav prikazuje sučelje za izradu izvještaja menija <br> (3) Radnik unosi podatke u izvještaj <br> (4) Sustav pohranjuje izvještaj u sustav <br> (5) Sustav zatvara sučelje za izradu izvještaja menija |
-| **Alternativni procesi**           | **A** (1) Radnik nije autoriziran za pristup izradi izvještaja menija <br> (2-5) Sustav ne dopušta pristup izradi izvještaja menija <br> **B** (1-2) Kao standardni proces <br> (3') Radnik unosi nevaljane podatke u izvještaj <br> (4-5) Kao u standardnom procesu |
+|**Naziv**|**Opis**|
+|-----|--------|
+|**Sudionici:**|Radnik|
+|**Okidači:**|Radnik pristupa stvaranju izvještaja menija|
+|**Preduvjet:**|Radnik je prijavljen u sustav|
+|**Stanje sustava nakon uspješnog izvršenja:** | Stvoren je novi izvještaj menija.|
+|**Iznimke:**|1. Radnik ne može pristupiti izradi izvještaja menija. <br> 2. Radnik unosi nevaljane podatke u izvještaj.|
+|**Stanje sustava nakon pojave iznimke:**|1. Radnik nije uspio pristupiti izradi izvještaja menija. <br> 2. Nevaljani podaci nisu pohranjeni u sustavu.|
+|**Standardni proces:**|(1) Radnik pristupa stvaranju izvještaja menija <br> (2) Sustav prikazuje sučelje za izradu izvještaja menija <br> (3) Radnik unosi podatke u izvještaj <br> (4) Sustav pohranjuje izvještaj u sustav <br> (5) Sustav zatvara sučelje za izradu izvještaja menija |
+|**Alternativni procesi**|**A** <br> (1) Radnik nije autoriziran za pristup izradi izvještaja menija <br> (2-5) Sustav ne dopušta pristup izradi izvještaja menija <br> **B** <br> (1-2) Kao standardni proces <br> (3') Radnik unosi nevaljane podatke u izvještaj <br> (4-5) Kao u standardnom procesu |
 
 
 ### 2.3.2. Skice ekrana uključenih u Izrada izvještaja menija
